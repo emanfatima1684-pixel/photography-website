@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soulful Shots</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav aria-label="Main Navigation">
+        <div class="logo">
+            <h1>Soulful Shots</h1>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><button class="buy-now">Buy Now</button></li>
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="content-box">
+            <h1>Photographer</h1>
+            <p>"Welcome to Soulful Shots. Through the lens, I seek to capture the fleeting, silent stories of the natural world. From the quiet grandeur of a mountain landscape to the intricate details of a single dewdrop on a leaf, my work is a tribute to the raw and untamed beauty that surrounds us. Each photograph is an invitation to pause, to breathe, and to reconnect with the planet's enduring grace and power."</p>
+            <button>SHOP NOW</button>
+        </div>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="image2-2.png" alt="Landscape">
+                <h3>Landscape</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="images.jpeg" alt="Wildlife">
+                <h3>Wildlife</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="astrography_gear.avif" alt="Astrophotography">
+                <h3>Astrophotography</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="impossible-to-kill-outdoor-plants-1-2000-f513b0574cb04674a1bce40b832b28dd.jpg" alt="Plants & Flowers">
+                <h3>Plants & Flowers</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="images (1).jpeg" alt="Weather">
+                <h3>Weather</h3>
+            </div>
+            <div class="gallery-item">
+                <img src="unnamed.jpg" alt="Seascape">
+                <h3>Seascape</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG SECTION -->
+    <section class="blog-section" id="blog">
+        <h2>Latest Blog Posts</h2>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="sunrise.jpeg" alt="Capturing the Perfect Sunrise">
+                <div class="blog-content">
+                    <h3>Capturing the Perfect Sunrise</h3>
+                    <p>Discover tips and tricks to capture the beauty of a sunrise with your camera, from location scouting to camera settings.</p>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="bears.jpeg" alt="Wildlife Photography Essentials">
+                <div class="blog-content">
+                    <h3>Wildlife Photography Essentials</h3>
+                    <p>Learn the best gear, techniques, and ethical practices for photographing animals in their natural habitats.</p>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="5a8610daca343.webp" alt="Night Sky Wonders">
+                <div class="blog-content">
+                    <h3>Night Sky Wonders</h3>
+                    <p>Explore astrophotography tips to capture the stars, the Milky Way, and other celestial beauties in stunning detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post" class="contact-form">
+        <div class="form-group">
+            <label for="location">Your Location</label>
+            <input type="text" id="location" name="location" placeholder="Enter your city or country" required>
+        </div>
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
+        </div>
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Type your message here" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+</section>
+
+</main>
+
+</body>
+</html>
